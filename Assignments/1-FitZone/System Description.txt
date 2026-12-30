@@ -1,0 +1,25 @@
+• Each member has a unique Member ID, first name, last name, date of birth, phone number, and an address consisting of street and city.
+
+• Each membership plan has a unique Plan ID, a plan name, duration in months, and a monthly fee.
+
+• Every member must subscribe to exactly one membership plan. A membership plan may be used by many members.
+
+• Each trainer has a unique Trainer ID, first name, last name, phone number, hire date, and a specialty.
+
+• Each fitness class has a unique Class ID, class name, difficulty level, class date, start time, and maximum capacity.
+
+• Each fitness class is led by exactly one trainer. A trainer may lead several fitness classes, or may currently lead none.
+
+• Each room has a unique Room Number, room name, and capacity.
+
+• Each fitness class is held in exactly one room. A room may be used for many fitness classes at different times.
+
+• A member may register for many fitness classes, and each fitness class may have many registered members.
+
+• For every member registration in a fitness class, FitZone must store the Registration Date and Registration Status (for example: Registered, Attended, Cancelled).
+
+• Each certification has a unique Certification Code, certification name, and issuing organization.
+
+• A trainer may hold several certifications, and the same certification may be held by several trainers.
+
+• FitZone also wants to store the date on which a trainer earned each certification.
